@@ -1,7 +1,7 @@
 # SkeleWAM project website
 
-Authors: Juyi Sheng, Hua Wang, Mengyuan Liu.
-Affiliation: Peking University (all authors).
+Authors: Juyi Sheng, Hua Wang, Jinquan Zhang, Jingcai Guo, Jun Liu, Junsong Yuan, Mengyuan Liu.
+Peking University affiliation: Juyi Sheng, Hua Wang, Mengyuan Liu.
 
 ## Preview
 
