@@ -8,3 +8,29 @@
 /* Shared affiliation and compact citation section. */
 .authors{margin-bottom:15px}.affiliation{display:flex;justify-content:center;align-items:center;gap:12px;margin:0 auto 25px;color:#8c1521;text-align:left}.affiliation>img{width:42px;height:42px;object-fit:contain}.affiliation>span{font:650 16px/1.35 var(--heading)}.footer-affiliation{display:inline-block;color:#8c1521;margin-top:5px}.citation-heading h2{font:700 23px/1.3 var(--heading);margin:0;letter-spacing:-.5px}.citation-section{padding-top:58px}
 @media(max-width:760px){.affiliation{margin-bottom:23px;gap:10px}.affiliation>img{width:37px;height:37px}.affiliation>span{font-size:15px}.citation-heading h2{font-size:22px}.citation-section{padding-top:42px}}
+
+.overview-film { margin-bottom: 22px; }
+.overview-film .film-topline h3 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 14px; letter-spacing: normal; }
+.overview-film video { aspect-ratio: 16/9; }
+.overview-film figcaption { flex-wrap: wrap; }
+.overview-film figcaption > span:last-child { display: inline; }
+.section-jump { color: var(--teal); font-weight: 650; text-decoration: underline; text-underline-offset: 2px; }
+.lighting-content { padding: 0 18px 18px; }
+.lighting-content .table-note { margin-top: 0; }
+.lighting-content .paper-figure { margin: 14px 0 0; max-width: none; }
+.snapshot-details .paper-figure { width: calc(100% - 36px); margin: 0 18px 18px; max-width: none; padding-bottom: 16px; }
+.lighting-content .paper-figure figcaption { padding-top: 8px; text-align: left; }
+.xarm-results { margin-top: 48px; }
+.xarm-results .table-title { margin: 0 0 8px; }
+.xarm-results h3 { font-size: 26px; }
+.xarm-intro { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+.xarm-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.xarm-clip { margin: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--white); }
+.xarm-clip video { width: 100%; height: auto; aspect-ratio: 8/3; object-fit: contain; background: #142b3b; }
+.xarm-clip figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; padding: 9px 12px; font-size: 13px; }
+.xarm-clip figcaption strong { font-weight: 650; }
+.xarm-clip figcaption span { color: #146f83; font-weight: 650; white-space: nowrap; }
+@media (max-width: 760px) {
+  .xarm-gallery { grid-template-columns: 1fr; }
+  .lighting-content { padding-inline: 10px; }
+}
