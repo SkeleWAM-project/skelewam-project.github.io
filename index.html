@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#157b91">
+  <meta name="theme-color" content="#155e66">
   <meta name="description" content="SkeleWAM: Skeleton World-Action Modeling for Efficient Robotic Manipulation. A compact world action model built on sparse 3D robot–object geometry.">
   <meta property="og:title" content="SkeleWAM — Skeleton World-Action Modeling">
   <meta property="og:description" content="Sparse 3D geometry for efficient robotic manipulation. Explore the method, multi-view visualizations, and results.">
   <meta property="og:type" content="website">
   <title>SkeleWAM | Skeleton World-Action Modeling</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23122333'/%3E%3Cpath d='M11 35L17 19L30 12L37 28' fill='none' stroke='%235cd5dc' stroke-width='3'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='11' cy='35' r='4'/%3E%3Ccircle cx='17' cy='19' r='4'/%3E%3Ccircle cx='30' cy='12' r='4'/%3E%3Ccircle cx='37' cy='28' r='4'/%3E%3C/g%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=20261206-robots">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23155e66'/%3E%3Cpath d='M11 35L17 19L30 12L37 28' fill='none' stroke='%23d2efef' stroke-width='3'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='11' cy='35' r='4'/%3E%3Ccircle cx='17' cy='19' r='4'/%3E%3Ccircle cx='30' cy='12' r='4'/%3E%3Ccircle cx='37' cy='28' r='4'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=20261206-style">
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -19,78 +19,75 @@
     <symbol id="i-skeleton" viewBox="0 0 32 32"><path d="m5 25 5-13 10-6 7 15"/><circle cx="5" cy="25" r="2.6"/><circle cx="10" cy="12" r="2.6"/><circle cx="20" cy="6" r="2.6"/><circle cx="27" cy="21" r="2.6"/></symbol>
     <symbol id="i-paper" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8Zm0 0v5h5M8 12h8M8 16h6"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 3 9 5v9l-9 5-9-5V8Zm0 10 9-5M12 13 3 8m9 5v9m-9-14 9 5 9-5"/></symbol>
     <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 6h12v12H3Zm12 4 6-4v12l-6-4"/></symbol>
-    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8Z"/></symbol>
     <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 3l6 6m12-6-6 6M3 21l6-6m12 6-6-6"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V3H3v13h5"/></symbol>
   </defs></svg>
   <header class="site-header">
     <nav class="nav-wrap" aria-label="Main navigation">
-      <a class="brand" href="#"><svg class="icon brand-icon"><use href="#i-skeleton"/></svg><span>Skele<span class="teal">WAM</span></span></a>
+      <a class="brand" href="#"><svg class="icon brand-icon" aria-hidden="true"><use href="#i-skeleton"/></svg><span>SkeleWAM</span></a>
       <div class="nav-links"><a href="#overview">Overview</a><a href="#demos">Demos</a><a href="#method">Method</a><a href="#results">Results</a></div>
-      <a class="nav-paper" href="https://arxiv.org/abs/2610.02120" target="_blank" rel="noopener"><svg class="icon"><use href="#i-paper"/></svg> Paper <span aria-hidden="true">↗</span></a>
+      <a class="nav-paper" href="https://arxiv.org/abs/2610.02120" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-paper"/></svg> arXiv <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero container">
-      <div class="eyebrow"><svg class="icon"><use href="#i-skeleton"/></svg> ROBOT LEARNING THROUGH GEOMETRY</div>
-      <h1>Skele<span>WAM</span></h1>
-      <p class="paper-title">Skeleton World-Action Modeling<br>for Efficient Robotic Manipulation</p>
+      <h1>SkeleWAM</h1>
+      <p class="paper-title">Skeleton World-Action Modeling<br class="wide-break"> for Efficient Robotic Manipulation</p>
       <p class="authors">Juyi&nbsp;Sheng<sup>1</sup>, Hua&nbsp;Wang<sup>1</sup>, Jinquan&nbsp;Zhang, Jingcai&nbsp;Guo, Jun&nbsp;Liu, Junsong&nbsp;Yuan, Mengyuan&nbsp;Liu<sup>1</sup></p>
       <div class="affiliation"><img src="assets/images/pku.png" alt="Peking University emblem" width="180" height="180"><span><sup>1</sup> Peking University</span></div>
-      <div class="hero-actions"><a class="button button-dark" href="https://arxiv.org/abs/2610.02120" target="_blank" rel="noopener"><svg class="icon"><use href="#i-paper"/></svg> Read the preprint</a><a class="button button-light" href="#demos"><svg class="icon"><use href="#i-play"/></svg> Explore the demos</a></div>
-      <p class="hero-summary">A world action model that learns to manipulate<br class="desktop-break"> through <strong>sparse 3D robot–object structure.</strong> <a class="section-jump" href="#project-overview">Watch the overview</a>.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://arxiv.org/abs/2610.02120" target="_blank" rel="noopener">Preprint</a>
+        <a class="button" href="#project-overview">Overview video</a>
+        <a class="button" href="#demos">Robot demos</a>
+      </div>
       <figure class="hero-film">
-        <div class="film-topline"><span><svg class="icon"><use href="#i-camera"/></svg> FROM OBSERVATION TO SKELETON</span><span class="film-tag">Real-world visualization</span></div>
         <video id="hero-video" controls autoplay muted loop playsinline preload="metadata" poster="assets/posters/2-2-front_2d3d-poster.jpg" aria-label="Recorded drawer interaction with its reconstructed 3D skeleton"><source src="assets/videos/2-2/front_2d3d.mp4" type="video/mp4"></video>
-        <figcaption><span>Keep the geometry. Learn the interaction.</span><span>RGB with landmarks <span aria-hidden="true">↔</span> 3D skeleton</span></figcaption>
+        <figcaption><strong>ARX R5 opening a drawer.</strong> RGB with landmarks and the reconstructed 3D skeleton.</figcaption>
       </figure>
-      <div class="metrics" aria-label="Key results from the manuscript"><div><strong>85.9<span>%</span></strong><p>LIBERO-Plus success</p></div><div><strong>0.07<span>B</span></strong><p>Policy and perception parameters</p></div><div><strong>29<span> ms</span></strong><p>Inference on NVIDIA H20</p></div><div><strong>91.0<span>%</span></strong><p>Real-world average success</p></div></div>
-      <p class="result-note">Updated experiments · RGB-D observation setting</p>
+      <div class="metrics" aria-label="Key results from the manuscript"><div><strong>85.9<span>%</span></strong><p>LIBERO-Plus zero-shot success</p></div><div><strong>0.07<span>B</span></strong><p>Policy and perception parameters</p></div><div><strong>29<span> ms</span></strong><p>Inference on NVIDIA H20</p></div><div><strong>91.0<span>%</span></strong><p>Mean ARX R5 success</p></div></div>
     </section>
     <section id="overview" class="section container">
-      <div class="section-heading"><span class="section-index">01 / THE IDEA</span><h2>A little structure goes a long way.</h2><p>Robot joints, object centers, and interaction points form a shared geometric language for action and prediction.</p></div>
-      <div class="overview-copy"><p>SkeleWAM represents the scene as a sparse 3D skeleton built from RGB-D observations and robot proprioception.</p><p>Future skeleton prediction supervises training. At inference, SkeleWAM generates actions from the current skeleton and language instruction.</p></div>
+      <div class="section-heading"><h2>Overview</h2></div>
+      <p class="section-intro">SkeleWAM builds a sparse 3D skeleton of the robot and objects from RGB-D observations and proprioception. At inference, it generates actions from the current skeleton and a language instruction.</p>
       <figure id="project-overview" class="hero-film overview-film" aria-labelledby="overview-video-title">
         <div class="film-topline"><h3 id="overview-video-title"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Project overview</h3><span class="film-tag">2:50</span></div>
         <video id="overview-video" controls playsinline preload="none" poster="assets/posters/overview-poster.jpg" aria-labelledby="overview-video-title">
           <source src="assets/videos/overview.mp4" type="video/mp4">
           <a href="assets/videos/overview.mp4">Open the overview video</a>
         </video>
-        <figcaption><span>Skeleton construction, policy learning, and robot demonstrations.</span><span>English narration and on-screen captions</span></figcaption>
+        <figcaption>Method and robot demonstrations with English narration and captions.</figcaption>
       </figure>
-      <figure class="paper-figure"><a href="assets/images/motivation_01.webp?v=20261206" target="_blank" rel="noopener" aria-label="Open the representation overview at full size"><img src="assets/images/motivation_01.webp?v=20261206" alt="Comparison of world-model representations, skeleton construction, and task success versus inference latency." width="2400" height="1075" loading="lazy"></a><figcaption><span><strong>A compact state space.</strong> Sparse robot–object geometry supports 85.9% success at 29 ms in the LIBERO-Plus evaluation.</span><span class="zoom-hint"><svg class="icon"><use href="#i-expand"/></svg> Open figure</span></figcaption></figure>
+      <figure class="paper-figure"><a href="assets/images/motivation_01.webp?v=20261206" target="_blank" rel="noopener" aria-label="Open the representation overview at full size"><img src="assets/images/motivation_01.webp?v=20261206" alt="Comparison of world-model representations, skeleton construction, and task success versus inference latency." width="2400" height="1075" loading="lazy"></a><figcaption><span>World-model representations, skeleton construction, and the LIBERO-Plus comparison.</span><span class="zoom-hint"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg> Open figure</span></figcaption></figure>
     </section>
     <section id="demos" class="demo-band">
       <div class="container">
-        <div class="section-heading"><span class="section-index">02 / SEE THE STRUCTURE</span><h2>ARX R5 demos</h2><p>Explore recorded robot interactions and their skeleton visualizations, from multiple viewpoints.</p></div>
+        <div class="section-heading"><h2>ARX R5 demos</h2><a class="section-jump" href="#xarm">xArm demos</a></div>
+        <p class="section-intro">Choose a task to view its reconstructed skeleton from three cameras. The RGB clips show separate trials.</p>
         <div class="task-picker" role="group" aria-label="Choose a manipulation task">
-          <button class="task-card selected" type="button" data-task="2-2" aria-pressed="true"><span class="task-thumbnail"><img src="assets/posters/open_drawer-poster.jpg" alt="" width="1280" height="720" loading="lazy"><span class="task-number">01</span></span><span>Open drawer</span></button>
-          <button class="task-card" type="button" data-task="1-2" aria-pressed="false"><span class="task-thumbnail"><img src="assets/posters/close_drawer-poster.jpg" alt="" width="1280" height="720" loading="lazy"><span class="task-number">02</span></span><span>Close drawer</span></button>
-          <button class="task-card" type="button" data-task="3-2" aria-pressed="false"><span class="task-thumbnail"><img src="assets/posters/put_block_in_drawer-poster.jpg" alt="" width="1280" height="720" loading="lazy"><span class="task-number">03</span></span><span>Block in drawer</span></button>
-          <button class="task-card" type="button" data-task="4-2" aria-pressed="false"><span class="task-thumbnail"><img src="assets/posters/stack_blocks-poster.jpg" alt="" width="1280" height="720" loading="lazy"><span class="task-number">04</span></span><span>Stack blocks</span></button>
-          <button class="task-card" type="button" data-task="5-2" aria-pressed="false"><span class="task-thumbnail"><img src="assets/posters/stack_bowls-poster.jpg" alt="" width="1280" height="720" loading="lazy"><span class="task-number">05</span></span><span>Stack bowls</span></button>
+          <button class="task-card selected" type="button" data-task="2-2" aria-pressed="true"><span class="task-thumbnail"><img src="assets/posters/open_drawer-poster.jpg" alt="" width="1280" height="720" loading="lazy"></span><span>Open drawer</span></button>
+          <button class="task-card" type="button" data-task="1-2" aria-pressed="false"><span class="task-thumbnail"><img src="assets/posters/close_drawer-poster.jpg" alt="" width="1280" height="720" loading="lazy"></span><span>Close drawer</span></button>
+          <button class="task-card" type="button" data-task="3-2" aria-pressed="false"><span class="task-thumbnail"><img src="assets/posters/put_block_in_drawer-poster.jpg" alt="" width="1280" height="720" loading="lazy"></span><span>Block in drawer</span></button>
+          <button class="task-card" type="button" data-task="4-2" aria-pressed="false"><span class="task-thumbnail"><img src="assets/posters/stack_blocks-poster.jpg" alt="" width="1280" height="720" loading="lazy"></span><span>Stack blocks</span></button>
+          <button class="task-card" type="button" data-task="5-2" aria-pressed="false"><span class="task-thumbnail"><img src="assets/posters/stack_bowls-poster.jpg" alt="" width="1280" height="720" loading="lazy"></span><span>Stack bowls</span></button>
         </div>
         <div class="demo-viewer">
-          <div class="viewer-toolbar"><div class="segmented" role="group" aria-label="Video representation"><button type="button" data-mode="skeleton" aria-pressed="true"><svg class="icon"><use href="#i-skeleton"/></svg> Skeleton view</button><button type="button" data-mode="rgb" aria-pressed="false"><svg class="icon"><use href="#i-camera"/></svg> RGB video</button></div><div id="camera-picker" class="camera-picker" role="group" aria-label="Camera viewpoint"><button type="button" data-view="front" aria-pressed="true">Front</button><button type="button" data-view="top" aria-pressed="false">Top</button><button type="button" data-view="wrist" aria-pressed="false">Wrist</button></div></div>
+          <div class="viewer-toolbar"><div class="segmented" role="group" aria-label="Video representation"><button type="button" data-mode="skeleton" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-skeleton"/></svg> Skeleton view</button><button type="button" data-mode="rgb" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg> RGB video</button></div><div id="camera-picker" class="camera-picker" role="group" aria-label="Camera viewpoint"><button type="button" data-view="front" aria-pressed="true">Front</button><button type="button" data-view="top" aria-pressed="false">Top</button><button type="button" data-view="wrist" aria-pressed="false">Wrist</button></div></div>
           <div class="video-stage"><video id="demo-video" controls muted loop playsinline preload="none" poster="assets/posters/2-2-front_2d3d-poster.jpg" aria-label="Open drawer: front-view skeleton visualization"><source src="assets/videos/2-2/front_2d3d.mp4" type="video/mp4"></video><p id="video-error" class="video-error" hidden>Unable to load this video. <a id="video-direct" href="assets/videos/2-2/front_2d3d.mp4">Open the video file</a>.</p></div>
-          <div class="viewer-caption"><div><span class="instruction-label">LANGUAGE INSTRUCTION</span><p id="task-instruction" aria-live="polite">“Open drawer.”</p></div><span id="view-description">Front camera · RGB + reconstructed skeleton</span></div>
+          <div class="viewer-caption"><div><span class="instruction-label">Instruction</span><p id="task-instruction" aria-live="polite">“Open drawer.”</p></div><span id="view-description">Front camera · RGB + reconstructed skeleton</span></div>
         </div>
-        <p class="media-note">Skeleton views reconstruct recorded interactions. The RGB clips show separate trials. <a class="section-jump" href="#xarm">See xArm demos</a>.</p>
       </div>
     </section>
     <section id="method" class="section container">
-      <div class="section-heading"><span class="section-index">03 / HOW IT WORKS</span><h2>Predict geometry. Generate action.</h2><p>Future skeletons provide geometric supervision during training. At inference, the model generates actions directly.</p></div>
-      <div class="method-steps"><article><span class="step-icon"><svg class="icon"><use href="#i-skeleton"/></svg></span><span class="step-count">01</span><h3>Build the skeleton</h3><p>Combine object landmarks from RGB-D perception with robot joints from forward kinematics, in a shared robot-centric frame.</p></article><article><span class="step-icon"><svg class="icon"><use href="#i-cube"/></svg></span><span class="step-count">02</span><h3>Learn future geometry</h3><p>Encode skeleton topology and train world and action experts jointly with flow matching.</p></article><article><span class="step-icon"><svg class="icon"><use href="#i-spark"/></svg></span><span class="step-count">03</span><h3>Select and execute</h3><p>Medoid Action Consensus selects a representative sampled action chunk. Execute a prefix, update the skeleton, and replan.</p></article></div>
-      <figure class="paper-figure"><a href="assets/images/framework_01.webp?v=20261206" target="_blank" rel="noopener" aria-label="Open the SkeleWAM framework at full size"><img src="assets/images/framework_01.webp?v=20261206" alt="SkeleWAM framework: skeleton construction, language conditioning, world and action experts, future skeleton training, and Medoid Action Consensus." width="2400" height="938" loading="lazy"></a><figcaption><span><strong>The SkeleWAM framework.</strong> The future-skeleton branch supervises training. At inference, MAC selects one sampled action chunk.</span><span class="zoom-hint"><svg class="icon"><use href="#i-expand"/></svg> Open figure</span></figcaption></figure>
-      <div class="method-insight"><svg class="icon"><use href="#i-spark"/></svg><p><strong>Learning the future helps the present.</strong> Adding future-skeleton supervision improves LIBERO-Plus success from 80.1% to 85.9%, with the same action-only inference procedure.<span>Future-supervision ablation</span></p><strong class="insight-number">+5.8<span>percentage points</span></strong></div>
+      <div class="section-heading"><h2>Method</h2></div>
+      <div class="method-steps"><article><h3>Build the skeleton</h3><p>Combine RGB-D object landmarks and robot joints from forward kinematics in a shared coordinate frame.</p></article><article><h3>Train both experts</h3><p>Encode skeleton topology, then jointly train the world and action experts with flow matching.</p></article><article><h3>Select and execute</h3><p>Medoid Action Consensus selects one sampled action chunk. The robot executes its first steps, then replans.</p></article></div>
+      <figure class="paper-figure"><a href="assets/images/framework_01.webp?v=20261206" target="_blank" rel="noopener" aria-label="Open the SkeleWAM framework at full size"><img src="assets/images/framework_01.webp?v=20261206" alt="SkeleWAM framework: skeleton construction, language conditioning, world and action experts, future skeleton training, and Medoid Action Consensus." width="2400" height="938" loading="lazy"></a><figcaption><span>Skeleton construction, joint world–action training, and action selection.</span><span class="zoom-hint"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg> Open figure</span></figcaption></figure>
+      <p class="method-insight"><strong>Future-skeleton supervision</strong> raises LIBERO-Plus success from 80.1% to 85.9%, a gain of 5.8 percentage points.</p>
     </section>
     <section id="results" class="section container">
-      <div class="section-heading"><span class="section-index">04 / EXPERIMENTS</span><h2>Compact model. Robust manipulation.</h2><p>Zero-shot evaluation on 10,030 LIBERO-Plus variants across seven perturbation categories.</p></div>
-      <div class="result-highlights"><div><span class="mini-label">OVERALL SUCCESS</span><strong>85.9<span>%</span></strong><p><b>+3.7 points</b> over Cosmos-Policy</p></div><div><span class="mini-label">CAMERA PERTURBATIONS</span><strong>93.4<span>%</span></strong><p><b>+17.6 points</b> over Cosmos-Policy</p></div><div class="parameter-highlight"><span class="mini-label">MODEL SIZE</span><strong>0.07<span>B</span></strong><p>Policy and perception, excluding language encoder</p></div></div>
+      <div class="section-heading"><h2>Results</h2></div>
       <div class="table-title"><h3>LIBERO-Plus</h3><span>Success rate (%) · selected baselines</span></div>
+      <p class="section-intro">In zero-shot tests on 10,030 variants, SkeleWAM exceeds Cosmos-Policy by 3.7 percentage points overall and 17.6 points under camera perturbations.</p>
       <div class="table-scroll" tabindex="0" role="region" aria-label="LIBERO-Plus benchmark comparison; scroll horizontally on small screens">
         <table><thead><tr><th scope="col">Method</th><th scope="col">Parameters</th><th scope="col">Latency (ms)</th><th scope="col">Overall ↑</th><th scope="col">Camera ↑</th><th scope="col">Layout ↑</th></tr></thead><tbody>
           <tr><th scope="row">π<sub>0.5</sub></th><td>3.6B</td><td>75</td><td>84.4</td><td>78.4</td><td>84.5</td></tr>
@@ -101,20 +98,21 @@
           <tr class="ours"><th scope="row">SkeleWAM</th><td>0.07B</td><td>29</td><td>85.9</td><td>93.4</td><td>66.6</td></tr>
         </tbody></table>
       </div>
-      <p class="table-note">NVIDIA H20 latency includes language encoding, perception, and action generation. With privileged simulator coordinates, SkeleWAM reaches 87.7% overall.</p>
+      <p class="table-note">H20 latency includes language encoding, perception, and action generation. The SkeleWAM parameter count excludes the language encoder.</p>
       <details class="full-results"><summary>Results across all seven perturbation categories <span aria-hidden="true">+</span></summary><div class="table-scroll" tabindex="0" role="region" aria-label="Success rates across all perturbation categories"><table><thead><tr><th scope="col">Method</th><th scope="col">Camera</th><th scope="col">Robot</th><th scope="col">Language</th><th scope="col">Light</th><th scope="col">Background</th><th scope="col">Noise</th><th scope="col">Layout</th></tr></thead><tbody><tr><th scope="row">Cosmos-Policy</th><td>75.8</td><td>63.3</td><td>81.7</td><td>96.5</td><td>88.9</td><td>92.7</td><td>82.2</td></tr><tr class="ours"><th scope="row">SkeleWAM</th><td>93.4</td><td>71.9</td><td>89.1</td><td>94.7</td><td>96.0</td><td>93.9</td><td>66.6</td></tr></tbody></table></div></details>
-      <p class="limitation"><strong>Where there is room to improve.</strong> SkeleWAM reaches 66.6% under layout perturbations, compared with 84.5% for π<sub>0.5</sub>.</p>
-      <div id="arx-r5" class="realworld-heading"><div><span class="section-index">BEYOND SIMULATION</span><h3>ARX R5 evaluation</h3><p>We evaluated five tasks on an ARX R5 using three seeds and 20 trials per task per seed for each method.</p></div><div class="realworld-stat"><strong>91.0<span>%</span></strong><p>Mean success across five tasks</p></div></div>
-      <figure class="paper-figure"><a href="assets/images/realworld_performance_01.webp?v=20261206-robots" target="_blank" rel="noopener" aria-label="Open the real-world results figure at full size"><img src="assets/images/realworld_performance_01.webp?v=20261206-robots" alt="Representative successful rollouts for opening a drawer, placing a block in a drawer, and stacking bowls, with early, interaction, late, and skeleton views." width="2084" height="1041" loading="lazy"></a><figcaption><span><strong>From contact to completion.</strong> Three successful rollouts from the real-world evaluation (Figure 4).</span><span class="zoom-hint"><svg class="icon"><use href="#i-expand"/></svg> Open figure</span></figcaption></figure>
-      <div class="table-title"><h3>Real-world success rates</h3><span>Success rate (%) · mean ± sample SD</span></div>
+      <p class="table-note">Using privileged simulator coordinates, SkeleWAM reaches 87.7% overall. Under layout perturbations, the RGB-D model reaches 66.6% compared with 84.5% for π<sub>0.5</sub>.</p>
+      <div id="arx-r5" class="table-title result-subsection"><h3>ARX R5 evaluation</h3><span>Success rate (%) · mean ± sample SD</span></div>
+      <p class="section-intro">Five tasks, three seeds, and 20 trials per task per seed for each method.</p>
+
       <div class="table-scroll" tabindex="0" role="region" aria-label="Real-world benchmark results; scroll horizontally on small screens"><table class="realworld-table"><thead><tr><th scope="col">Method</th><th scope="col">Open<br>drawer</th><th scope="col">Close<br>drawer</th><th scope="col">Stack<br>blocks</th><th scope="col">Stack<br>bowls</th><th scope="col">Block in<br>drawer</th><th scope="col">Average ↑</th></tr></thead><tbody>
         <tr><th scope="row">Fast-WAM</th><td>76.7 ± 2.9</td><td>75.0 ± 8.7</td><td>61.7 ± 7.6</td><td>70.0 ± 5.0</td><td>73.3 ± 7.6</td><td>71.3 ± 5.0</td></tr>
         <tr><th scope="row">π<sub>0.5</sub></th><td>83.3 ± 2.9</td><td>80.0 ± 5.0</td><td>83.3 ± 2.9</td><td>81.7 ± 2.9</td><td>86.7 ± 2.9</td><td>83.0 ± 1.0</td></tr>
         <tr><th scope="row">Cosmos-Policy</th><td>83.3 ± 2.9</td><td>81.7 ± 2.9</td><td>83.3 ± 5.8</td><td>86.7 ± 5.8</td><td>80.0 ± 5.0</td><td>83.0 ± 3.5</td></tr>
         <tr class="ours"><th scope="row">SkeleWAM</th><td>95.0 ± 5.0</td><td>85.0 ± 0.0</td><td>90.0 ± 0.0</td><td>93.3 ± 2.9</td><td>91.7 ± 2.9</td><td>91.0 ± 1.7</td></tr>
       </tbody></table></div>
-      <p class="table-note">The overall rate is the unweighted mean across five tasks. The sample standard deviation is calculated across seeds.</p>
-      <details class="setup-details"><summary><svg class="icon"><use href="#i-camera"/></svg> View the experimental setup <span aria-hidden="true">+</span></summary><figure><img src="assets/images/setup_01.webp?v=20261206-robots" alt="ARX R5 robotic arm in a tabletop workspace with external and wrist-mounted RealSense cameras, drawers, blocks, and bowls." width="1104" height="836" loading="lazy"><figcaption>Figure 3. The ARX R5 with external and wrist-mounted RealSense cameras.</figcaption></figure></details>
+      <p class="table-note">The overall rate is the unweighted mean across tasks. Sample standard deviations are computed across seeds.</p>
+      <figure class="paper-figure arx-rollouts"><a href="assets/images/realworld_performance_01.webp?v=20261206-robots" target="_blank" rel="noopener" aria-label="Open the real-world results figure at full size"><img src="assets/images/realworld_performance_01.webp?v=20261206-robots" alt="Representative successful rollouts for opening a drawer, placing a block in a drawer, and stacking bowls, with early, interaction, late, and skeleton views." width="2084" height="1041" loading="lazy"></a><figcaption><span>Successful ARX R5 rollouts for opening a drawer, placing a block in a drawer, and stacking bowls.</span><span class="zoom-hint"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg> Open figure</span></figcaption></figure>
+      <details class="setup-details"><summary><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg> View the experimental setup <span aria-hidden="true">+</span></summary><figure><img src="assets/images/setup_01.webp?v=20261206-robots" alt="ARX R5 robotic arm in a tabletop workspace with external and wrist-mounted RealSense cameras, drawers, blocks, and bowls." width="1104" height="836" loading="lazy"><figcaption>ARX R5 with external and wrist-mounted RealSense cameras.</figcaption></figure></details>
       <details class="setup-details snapshot-details">
         <summary>More ARX R5 snapshots <span aria-hidden="true">+</span></summary>
         <figure class="paper-figure">
@@ -124,7 +122,7 @@
       <details class="setup-details lighting-details">
         <summary>ARX R5 under changed lighting <span aria-hidden="true">+</span></summary>
         <div class="lighting-content">
-          <p class="table-note" id="lighting-note">Success rate (%) as mean ± sample SD over three seeds, with 20 trials per task per seed under each lighting condition. The other experimental conditions were fixed.</p>
+          <p class="table-note" id="lighting-note">Success rates (%) are mean ± sample SD across three seeds, with 20 trials per task per seed. Only lighting changed.</p>
           <div class="table-scroll" tabindex="0" role="region" aria-label="ARX R5 success rates by lighting condition" aria-describedby="lighting-note">
             <table><thead><tr><th scope="col">Task</th><th scope="col">Standard lighting</th><th scope="col">Changed lighting</th></tr></thead><tbody>
               <tr><th scope="row">Block in drawer</th><td>91.7 ± 2.9</td><td>91.7 ± 2.9</td></tr>
@@ -139,8 +137,8 @@
         </div>
       </details>
       <div id="xarm" class="xarm-results" role="region" aria-labelledby="xarm-title">
-        <div class="table-title"><h3 id="xarm-title">xArm demos and results</h3></div>
-        <p class="xarm-intro">We trained a separate xArm policy and adapted the skeletonizer for this setup. Each task was evaluated over 20 trials.</p>
+        <div class="table-title"><h3 id="xarm-title">xArm evaluation</h3><span>20 trials per task</span></div>
+        <p class="section-intro">We trained a separate policy for xArm and adapted the skeletonizer to this setup. Videos pair recorded interactions with reconstructed 3D skeletons.</p>
         <div class="xarm-gallery">
           <figure class="xarm-clip">
             <video controls playsinline preload="none" poster="assets/posters/xarm/stack-bowls-poster.jpg" aria-label="xArm stack bowls with reconstructed 3D skeleton">
@@ -164,7 +162,6 @@
             <figcaption><strong>Place a block in a bowl</strong><span>90% success (18/20)</span></figcaption>
           </figure>
         </div>
-        <p class="media-note">Videos show recorded interactions with their reconstructed 3D skeletons.</p>
         <details class="setup-details snapshot-details">
           <summary>Compare RGB and 3D snapshots <span aria-hidden="true">+</span></summary>
           <figure class="paper-figure">
@@ -174,7 +171,7 @@
       </div>
     </section>
     <section class="section container citation-section" id="citation" aria-labelledby="citation-title">
-      <div class="citation-heading"><h2 id="citation-title">Citation</h2><button class="copy-button" id="copy-citation" type="button"><svg class="icon"><use href="#i-copy"/></svg><span>Copy BibTeX</span></button></div>
+      <div class="citation-heading"><h2 id="citation-title">Citation</h2><button class="copy-button" id="copy-citation" type="button"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy BibTeX</span></button></div>
       <pre class="citation"><code id="citation-text">@misc{sheng2026skelewam,
   title        = {SkeleWAM: Skeleton World-Action Modeling for Efficient Robotic Manipulation},
   author       = {Sheng, Juyi and Wang, Hua and Zhang, Jinquan and Guo, Jingcai and
@@ -186,6 +183,6 @@
       <p class="table-note">This BibTeX cites the project page. The public arXiv preprint has an earlier author list.</p>
     </section>
   </main>
-  <footer class="site-footer container"><a class="brand" href="#"><svg class="icon brand-icon"><use href="#i-skeleton"/></svg>SkeleWAM</a><p>Juyi&nbsp;Sheng<sup>1</sup>, Hua&nbsp;Wang<sup>1</sup>, Jinquan&nbsp;Zhang, Jingcai&nbsp;Guo, Jun&nbsp;Liu, Junsong&nbsp;Yuan, Mengyuan&nbsp;Liu<sup>1</sup><br><span class="footer-affiliation"><sup>1</sup> Peking University</span></p><a href="https://arxiv.org/abs/2610.02120" target="_blank" rel="noopener">Read the preprint ↗</a></footer>
+  <footer class="site-footer container"><a class="brand" href="#"><svg class="icon brand-icon" aria-hidden="true"><use href="#i-skeleton"/></svg>SkeleWAM</a><p>Juyi&nbsp;Sheng<sup>1</sup>, Hua&nbsp;Wang<sup>1</sup>, Jinquan&nbsp;Zhang, Jingcai&nbsp;Guo, Jun&nbsp;Liu, Junsong&nbsp;Yuan, Mengyuan&nbsp;Liu<sup>1</sup><br><span class="footer-affiliation"><sup>1</sup> Peking University</span></p><a href="https://arxiv.org/abs/2610.02120" target="_blank" rel="noopener">Read the preprint ↗</a></footer>
 </body>
 </html>
