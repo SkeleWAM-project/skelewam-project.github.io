@@ -92,20 +92,6 @@ sup, sub { line-height: 0; }
 figcaption { color: var(--muted); font-size: 14px; line-height: 1.45; }
 figcaption strong { color: var(--ink); font-weight: 650; }
 .hero-film figcaption { padding: 9px 13px; }
-.overview-film { margin-bottom: 23px; }
-.overview-film video { aspect-ratio: 16 / 9; }
-.film-topline {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 13px;
-  background: var(--quiet);
-  color: var(--muted);
-  font-size: 13px;
-}
-.film-topline h3 { display: flex; align-items: center; gap: 6px; color: var(--ink); font-size: 14px; font-weight: 650; }
-.film-topline .icon { color: var(--accent); }
 .metrics {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

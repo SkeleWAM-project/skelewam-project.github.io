@@ -10,7 +10,7 @@
   <meta property="og:type" content="website">
   <title>SkeleWAM | Skeleton World-Action Modeling</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23155e66'/%3E%3Cpath d='M11 35L17 19L30 12L37 28' fill='none' stroke='%23d2efef' stroke-width='3'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='11' cy='35' r='4'/%3E%3Ccircle cx='17' cy='19' r='4'/%3E%3Ccircle cx='30' cy='12' r='4'/%3E%3Ccircle cx='37' cy='28' r='4'/%3E%3C/g%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=20261206-style">
+  <link rel="stylesheet" href="styles.css?v=20261208-overview">
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -18,7 +18,6 @@
   <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
     <symbol id="i-skeleton" viewBox="0 0 32 32"><path d="m5 25 5-13 10-6 7 15"/><circle cx="5" cy="25" r="2.6"/><circle cx="10" cy="12" r="2.6"/><circle cx="20" cy="6" r="2.6"/><circle cx="27" cy="21" r="2.6"/></symbol>
     <symbol id="i-paper" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8Zm0 0v5h5M8 12h8M8 16h6"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z"/></symbol>
     <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 6h12v12H3Zm12 4 6-4v12l-6-4"/></symbol>
     <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 3l6 6m12-6-6 6M3 21l6-6m12 6-6-6"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V3H3v13h5"/></symbol>
@@ -38,7 +37,6 @@
       <div class="affiliation"><img src="assets/images/pku.png" alt="Peking University emblem" width="180" height="180"><span><sup>1</sup> Peking University</span></div>
       <div class="hero-actions">
         <a class="button button-primary" href="https://arxiv.org/abs/2610.02120" target="_blank" rel="noopener">Preprint</a>
-        <a class="button" href="#project-overview">Overview video</a>
         <a class="button" href="#demos">Robot demos</a>
       </div>
       <figure class="hero-film">
@@ -48,16 +46,8 @@
       <div class="metrics" aria-label="Key results from the manuscript"><div><strong>85.9<span>%</span></strong><p>LIBERO-Plus zero-shot success</p></div><div><strong>0.07<span>B</span></strong><p>Policy and perception parameters</p></div><div><strong>29<span> ms</span></strong><p>Inference on NVIDIA H20</p></div><div><strong>91.0<span>%</span></strong><p>Mean ARX R5 success</p></div></div>
     </section>
     <section id="overview" class="section container">
-      <div class="section-heading"><h2>Overview</h2></div>
+      <div class="section-heading"><h2 id="project-overview">Overview</h2></div>
       <p class="section-intro">SkeleWAM builds a sparse 3D skeleton of the robot and objects from RGB-D observations and proprioception. At inference, it generates actions from the current skeleton and a language instruction.</p>
-      <figure id="project-overview" class="hero-film overview-film" aria-labelledby="overview-video-title">
-        <div class="film-topline"><h3 id="overview-video-title"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg> Project overview</h3><span class="film-tag">2:50</span></div>
-        <video id="overview-video" controls playsinline preload="none" poster="assets/posters/overview-poster.jpg?v=20261206-bowls" aria-labelledby="overview-video-title">
-          <source src="assets/videos/overview.mp4" type="video/mp4">
-          <a href="assets/videos/overview.mp4">Open the overview video</a>
-        </video>
-        <figcaption>Method and robot demonstrations with English narration and captions.</figcaption>
-      </figure>
       <figure class="paper-figure"><a href="assets/images/motivation_01.webp?v=20261206" target="_blank" rel="noopener" aria-label="Open the representation overview at full size"><img src="assets/images/motivation_01.webp?v=20261206" alt="Comparison of world-model representations, skeleton construction, and task success versus inference latency." width="2400" height="1075" loading="lazy"></a><figcaption><span>World-model representations, skeleton construction, and the LIBERO-Plus comparison.</span><span class="zoom-hint"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg> Open figure</span></figcaption></figure>
     </section>
     <section id="demos" class="demo-band">
